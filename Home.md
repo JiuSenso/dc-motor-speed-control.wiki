@@ -1,11 +1,9 @@
 # DC Motor Controller
 
-## Table of contents
 * [Project description](#Project-description)
 * [Hardware](#Hardware)
 * [Technologies](#Technologies)
 * [How to run](#How-to-run)
-* [Development](#Development)
 
 ## Project description
 The main purpose of this project is to control DC motors in open loop, in order to set speed and direction in real time.
